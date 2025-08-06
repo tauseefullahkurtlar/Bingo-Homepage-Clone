@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Homepage Clone of Bing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body,
+        html {
+            height: 100%;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+
+        .hero {
+            background-image: url('https://placehold.co/1910x1070');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            position: relative;
+            color: rgb(124, 112, 112);
+        }
+
+
+        .top-nav {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            display: flex;
+            gap: 20px;
+            font-size: 16px;
+        }
+
+        .top-nav a {
+            color: rgb(17, 13, 13);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .top-nav a:hover {
+            text-decoration: underline;
+            color: #ebe3e3;
+        }
+
+
+        .logo {
+            position: absolute;
+            top: 30px;
+            left: 40px;
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+
+
+        .center-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .search-bar {
+            display: flex;
+            background-color: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            outline: none;
+        }
+
+        .search-bar button {
+
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            border-top-right-radius: 30px;
+            border-bottom-right-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-bar button img {
+            width: 40px;
+            height: 40px;
+        }
+
+
+        .news-section {
+            background-color: #f9f9f9;
+            padding: 30px 5%;
+        }
+
+        .news-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .news-card {
+            background-color: white;
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .news-card img {
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .news-card p {
+            font-size: 14px;
+            color: #444;
+        }
+
+        @media (max-width: 768px) {
+            .top-nav {
+                top: 10px;
+                right: 10px;
+                font-size: 14px;
+            }
+
+            .logo {
+                top: 20px;
+                left: 20px;
+                font-size: 24px;
+            }
+
+            .search-bar input {
+                font-size: 14px;
+            }
+
+            .search-bar button {
+                font-size: 14px;
+                padding: 0 15px;
+            }
+
+            .news-title {
+                font-size: 18px;
+            }
+
+            .news-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .news-card img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <div class="logo">Microsoft Bing</div>
+
+        <div class="top-nav">
+            <a href="#">Sign in</a>
+            <a href="#">Settings</a>
+        </div>
+
+        <div class="center-content">
+            <div class="search-bar">
+                <input type="text" placeholder="Search the web">
+                <button>
+                    <img src="https://placehold.co/15x15" alt="Search Icon">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="news-section">
+        <div class="news-title">Popular Now</div>
+        <div class="news-grid">
+            <div class="news-card">
+                <img src="https://placehold.co/100x80" alt="News">
+                <p>Aurora Borealis also known as the North Lights...</p>
+            </div>
+            <div class="news-card">
+                <img src="https://placehold.co/100x80" alt="News">
+                <p>Cryptocurrency adigital currency using cryptoghraphy...</p>
+            </div>
+            <div class="news-card">
+                <img src="https://placehold.co/100x80" alt="News">
+                <p>Black Hole is a region in space where gravity...</p>
+            </div>
+            <div class="news-card">
+                <img src="https://placehold.co/100x80" alt="News">
+                <p>3D printing is a manufacturing process where ...</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
